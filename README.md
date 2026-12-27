@@ -24,8 +24,8 @@ An operations and commissioning platform for critical facilities.
 Locations, assets, and maintenance orders move through validated state
 machines; procedures carry four-eyes approval; work permits and
 mutual-exclusion constraints block unsafe combinations, like a second
-maintenance order on redundant equipment. Two orders started at the same
-moment can still both pass that check, and closing that is under way.
+maintenance order on redundant equipment. Of two such orders started at
+the same moment, one starts and the other is refused.
 Reads and writes are scoped per site, evidence files are stored under
 their content hash and re-verified on every download, and database
 triggers refuse updates and deletes of the audit trail. It runs on PostgreSQL or SQLite, the schema is under
